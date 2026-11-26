@@ -8,7 +8,7 @@ One word for the whole internet:
 
 > **brainrot**
 
-Why this word: the internet is a machine that rots your brain a little every time you open it. It sounds like a diagnosis — and it is one. It is funny on its own, true about the internet as a whole rather than any one app or site, and not the first obvious word anyone reaches for. Eight letters, spelled the way it sounds, no explanation needed. A reader laughs, then nods, because they know it is true about themselves too.
+Why this word: every scroll rots your brain a little more, and the word itself sounds like the diagnosis it describes. It is funny on its own, it says something true about the internet as a whole rather than one app or one mood, and it is not the first lazy answer anyone reaches for — "chaos", "memes" and "cats" all got there first. Eight letters, spelled the way it sounds, and it lands before the reader has time to think. They laugh, then they nod, because they know it is true about themselves too.
 
 ## Run
 
