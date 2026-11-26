@@ -20,6 +20,10 @@ written.
 import os
 from pathlib import Path
 
+# "brainrot" is the internet's own diagnosis: every feed, short video and
+# doomscroll session rots attention a little more, and the word itself
+# sounds like the condition it names — one word that accuses the reader
+# and the internet at the same time.
 ENTRY_WORD = "brainrot"
 
 
@@ -35,6 +39,8 @@ def check_word(word: str) -> None:
     """One word only: alphabetic, no spaces, 1-30 characters."""
     assert word.isalpha(), "entry must be a single alphabetic word"
     assert " " not in word, "entry must not contain a space"
+    # Exactly one token: splitting on any whitespace must leave one piece.
+    assert len(word.split()) == 1, "entry must be exactly one token"
     assert 1 <= len(word) <= 30, "entry must be 1-30 characters"
 
 
@@ -45,6 +51,9 @@ def main() -> None:
     # Read back what landed on disk and confirm it is exactly the word.
     assert target.read_text(encoding="utf-8") == ENTRY_WORD
     assert 1 <= len(target.read_text(encoding="utf-8")) <= 30
+    # Byte-exact: the file must hold the word and nothing else — no
+    # trailing newline, no BOM, no padding.
+    assert target.stat().st_size == len(ENTRY_WORD.encode("utf-8"))
 
 
 if __name__ == "__main__":
